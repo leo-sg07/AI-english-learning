@@ -1,0 +1,7 @@
+{
+  "name": "LingoGem - AI English Learning",
+  "description": "A comprehensive English learning platform powered by Gemini AI, featuring an interactive voice tutor, personalized lessons, and vocabulary management.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
